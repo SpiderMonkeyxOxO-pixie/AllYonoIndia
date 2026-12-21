@@ -68,4 +68,15 @@ NEW_GAMES = [
         "img": "/assets/images/games/spin-dost.png",
         "download_url": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
     },
+    {
+        "name": "KKK Rummy",
+        "slug": "kkk-rummy",
+        "category": "rummy",
+        "description": "KKK Rummy went live at 8:00 AM IST on 21 December 2026. It sits in the Rummy category because of its name, yet its icon shows slot reels and its download page is branded Saga Slots (the operator confirmed the link), and nobody has confirmed which games it actually carries. The operator, bonus, promo code, deposit and withdrawal minimums, app size and any Play Store listing are all unconfirmed too.",
+        "statuses": [("new", "NEW"), ("active", "DL: Available")],
+        "promo_status": "Checking",
+        "updated": "2026-12-21",
+        "img": "/assets/images/games/kkk-rummy.png",
+        "download_url": "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    },
 ]
