@@ -33,7 +33,8 @@ NEW_GAMES = [
         "promo_status": "Checking",
         "updated": "2026-11-05",
         "img": "/assets/images/games/cash-rummy.png",
-        "download_url": "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+        "download_url": "/go/cash-rummy",
+        "download_domain": "cashrummy99.com",
     },
     {
         "name": "123Rummy",
@@ -44,7 +45,8 @@ NEW_GAMES = [
         "promo_status": "Checking",
         "updated": "2026-11-16",
         "img": "/assets/images/games/123rummy.png",
-        "download_url": "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+        "download_url": "/go/123-rummy",
+        "download_domain": "123rummy2.com",
     },
     {
         "name": "Rush Gala",
@@ -55,7 +57,8 @@ NEW_GAMES = [
         "promo_status": "Checking",
         "updated": "2026-11-23",
         "img": "/assets/images/games/rush-gala.png",
-        "download_url": "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+        "download_url": "/go/rush-gala",
+        "download_domain": "rushgala.club",
     },
     {
         "name": "Spin Dost",
@@ -66,7 +69,8 @@ NEW_GAMES = [
         "promo_status": "Checking",
         "updated": "2026-12-01",
         "img": "/assets/images/games/spin-dost.png",
-        "download_url": "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+        "download_url": "/go/spindost",
+        "download_domain": "spindostagentagent.com",
     },
     {
         "name": "KKK Rummy",
@@ -77,6 +81,7 @@ NEW_GAMES = [
         "promo_status": "Checking",
         "updated": "2026-12-21",
         "img": "/assets/images/games/kkk-rummy.png",
-        "download_url": "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+        "download_url": "/go/saga-slots",
+        "download_domain": "sagaslots22.com",
     },
 ]

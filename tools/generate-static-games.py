@@ -125,7 +125,7 @@ def build_quick_answer(g):
 
 
 def build_key_takeaways(g, siblings):
-    domain = urlsplit(g["download_url"]).netloc.replace("www.", "")
+    domain = g.get("download_domain") or urlsplit(g["download_url"]).netloc.replace("www.", "")
     rows = [
         ("Category", CAT_LABEL[g["category"]]),
         ("Current download domain", domain),
