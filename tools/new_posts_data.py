@@ -435,7 +435,7 @@ NEW_POSTS = [
         "keywords": "jaiho91, jaiho 91 apk, jaiho91 apk download, jaiho91 login, jaiho91 promo code",
         "eyebrow": "Slots Games",
         "cover_image": "/assets/images/blog/jaiho91-apk-download.webp",
-        "image_alt": "Jaiho91 APK download guide showing the official download link, login process, and promo code status for Indian users",
+        "image_alt": "Jaiho91 APK download guide showing the download link, login process, and promo code status for Indian users",
         "breadcrumb_label": "Jaiho91 APK Download & Login Guide",
         "published_date": "2026-07-17",
         "body_html": f'''<div class="callout" style="border-color:rgba(34,197,94,0.35);background:rgba(34,197,94,0.08)">
@@ -447,7 +447,7 @@ NEW_POSTS = [
         <thead><tr><th>What</th><th>Details</th></tr></thead>
         <tbody>
           <tr><td>Category</td><td>Slots (not a card game, despite the "91")</td></tr>
-          <tr><td>Current download domain</td><td>jaihospinss.com &mdash; also currently used by Jaiho Spin</td></tr>
+          <tr><td>Current download domain</td><td>jaiho91api.com</td></tr>
           <tr><td>Login method</td><td>Phone number + SMS OTP, inside the app only</td></tr>
           <tr><td>Promo code schedule</td><td>Morning, afternoon, evening &mdash; updated daily</td></tr>
           <tr><td>Confused with</td><td>Jaiho Slot, Jaiho Spin &mdash; separate apps despite overlapping style</td></tr>
@@ -463,7 +463,7 @@ NEW_POSTS = [
       <p>Also worth noting: Jaiho91 is a slots game, not a card game, so if the "91" made you think of Rummy 91, this is a different category entirely &mdash; no live opponent, no hand of cards, each spin resolves independently against the house.</p>
 
       <h2>How Do I Download the Jaiho91 APK?</h2>
-      <p>Use the Download URL button on the <a href="/all-yono-games/jaiho91/" {LINK}>Jaiho91 directory page</a> &mdash; the current build is hosted at jaihospinss.com, the same domain currently used by Jaiho Spin, a common pattern across this network where a developer runs multiple apps under one distribution domain. That link isn't permanent either; the developer reissues it periodically with a new tracking code, so a link saved from a chat a few weeks ago has real odds of being dead today.</p>
+      <p>Use the Download URL button on the <a href="/all-yono-games/jaiho91/" {LINK}>Jaiho91 directory page</a> &mdash; the button now leads to jaiho91api.com. In July 2026 it went to jaihospinss.com, which Jaiho Spin also used then; neither app uses it now. That link isn't permanent either; the developer reissues it periodically with a new tracking code, so a link saved from a chat a few weeks ago has real odds of being dead today.</p>
       <p>Installing the APK follows the standard process for anything distributed outside the Play Store: your phone will show a security prompt blocking "installs from unknown sources," which is routine Android behavior, not anything specific to Jaiho91. Resolve it once via Settings &rarr; Security (or Apps &rarr; Special app access &rarr; Install unknown apps on newer Android versions), granting permission to whichever app handled the download.</p>
 
       <h2>How Does Jaiho91 Login Work?</h2>
@@ -751,7 +751,7 @@ NEW_POSTS = [
         "keywords": "top rummy yono, top rummy apk download, top rummy login, top rummy promo code",
         "eyebrow": "Rummy Games",
         "cover_image": "/assets/images/blog/top-rummy-apk-download.webp",
-        "image_alt": "Top Rummy APK download guide showing the official download link, login process, and promo code status for Indian users",
+        "image_alt": "Top Rummy APK download guide showing the download link, login process, and promo code status for Indian users",
         "breadcrumb_label": "Top Rummy APK Download & Login Guide",
         "published_date": "2026-07-10",
         "body_html": f'''<p>"Top rummy" is an awkward phrase to search, because it reads two ways at once. It could mean <em>the app called Top Rummy</em> &mdash; which is what this page is about. Or it could mean "which rummy app is best," a completely different question with no single answer, since "best" depends on what you're comparing (bonus size, table availability, how often it's actually online). If you typed "top rummy yono" hunting for a ranked list of rummy apps, the <a href="/blog/all-yono-rummy-games/" {LINK}>full All Yono rummy list</a> is closer to what you want. If you're after the specific app named Top Rummy, you're in the right place &mdash; here's what matters.</p>
@@ -761,10 +761,10 @@ NEW_POSTS = [
       </div>
 
       <h2>Confirming It's the Right App</h2>
-      <p>Top Rummy is one entry in the All Yono directory's rummy category, alongside 17 others. It's a standalone app with its own developer and its own accounts &mdash; not a "best of" list, not a ranking, and not affiliated with the All Yono brand beyond being listed in the same directory. If you came here from a screenshot or a Telegram forward that just said "top rummy," this is that app.</p>
+      <p>Top Rummy is one entry in the All Yono directory's rummy category, alongside 17 others. It's a separate listing with its own accounts &mdash; not a "best of" list, not a ranking, and not affiliated with the All Yono brand beyond being listed in the same directory. If you came here from a screenshot or a Telegram forward that just said "top rummy," this is that app.</p>
 
       <h2>Getting the APK</h2>
-      <p>The current build is hosted at toprummy.cc. That address is worth noting because the developer periodically reissues the link with a new tracking code attached, which means a link forwarded from a group chat last month has decent odds of being dead by now. The <a href="/all-yono-games/top-rummy/" {LINK}>Top Rummy directory page</a> is kept updated rather than static, so it's a safer bet than a saved link.</p>
+      <p>When this guide was written, the build was hosted at toprummy.cc. Since 22 December 2026 the Top Rummy button opens the Spin Rummy download site (spinrummy.cx) instead, because Top Rummy shares its referral link with Spin Rummy. Links like this also get reissued with new tracking codes, so a link forwarded from a group chat last month may be dead. The <a href="/all-yono-games/top-rummy/" {LINK}>Top Rummy directory page</a> is kept updated rather than static, so it's a safer bet than a saved link.</p>
       <p>Once downloaded, if your phone flags the install as coming from an unrecognized source, that's a standard Android safeguard for anything installed outside the Play Store &mdash; there's a one-time toggle for it under Settings &rarr; Security, and it applies to any sideloaded app, not just this one.</p>
 
       <h2>Logging In</h2>
@@ -792,7 +792,7 @@ NEW_POSTS = [
         "faqs": [
             {"question": "Does \"top rummy\" mean the best rummy app, or a specific app?", "answer": "Both readings exist, but this page is about the specific app named Top Rummy. For a ranked comparison across rummy apps in the directory, see the full rummy list instead."},
             {"question": "Is Top Rummy connected to the other rummy apps in the All Yono directory?", "answer": "Only by being listed in the same category. Ownership, accounts, and promo codes are all separate between apps."},
-            {"question": "Where do I get a working Top Rummy download link?", "answer": "From the directory page, not a saved or forwarded link — the developer periodically reissues the URL, so older copies are unreliable."},
+            {"question": "Where do I get a working Top Rummy download link?", "answer": "From the directory page, not a saved or forwarded link. Its button now opens the Spin Rummy download site (spinrummy.cx), and older copies of the old link are unreliable."},
             {"question": "Can I use a promo code from another rummy app in Top Rummy?", "answer": "No. Codes are tied to the specific app they were issued for and won't redeem elsewhere."},
         ],
     },
@@ -2096,18 +2096,18 @@ NEW_POSTS = [
         ],
     },
     {
-        "title": "Jaiho Spin APK Download 2026: Why It Shares a Domain With Jaiho91",
+        "title": "Jaiho Spin APK Download 2026: Login, Promo Codes and Where the Button Goes",
         "slug": "jaiho-spin-apk-download",
-        "meta_title": "Jaiho Spin APK Download 2026: Why It Shares a Domain With Jaiho91",
-        "meta_description": "Jaiho Spin currently shares its download domain with Jaiho91 — here's why that doesn't mean they're the same app, plus the current download, login, and promo code.",
+        "meta_title": "Jaiho Spin APK Download 2026: Login, Promo Codes and Where the Button Goes",
+        "meta_description": "Jaiho Spin's download button now opens the Rummy Zip download site. Here's what that means, how Jaiho Spin differs from Jaiho91, and how login and promo codes work.",
         "keywords": "jaiho spin, jaiho spin apk download, jaiho spin login, jaiho spin promo code",
         "eyebrow": "Arcade Games",
         "cover_image": "/assets/images/blog/jaiho-spin-apk-download.webp",
-        "image_alt": "Jaiho Spin APK download guide showing the official download link, login process, and promo code status for Indian users",
+        "image_alt": "Jaiho Spin APK download guide showing the download link, login process, and promo code status for Indian users",
         "breadcrumb_label": "Jaiho Spin APK Download & Login Guide",
         "published_date": "2026-07-17",
         "body_html": f'''<div class="callout" style="border-color:rgba(34,197,94,0.35);background:rgba(34,197,94,0.08)">
-        <strong>Quick answer:</strong> Jaiho Spin is an Arcade app in the All Yono lineup that happens to share its current download domain with <a href="/blog/jaiho91-apk-download/" {LINK}>Jaiho91</a> &mdash; two separate apps, not one. Get the current APK from the <a href="/all-yono-games/jaiho-spin/" {LINK}>Jaiho Spin page</a> on this directory, install it, verify your phone number inside the app, and check the Promo Code page for today's status before you start playing.
+        <strong>Quick answer:</strong> Jaiho Spin is an Arcade app in the All Yono lineup. It is a separate app from <a href="/blog/jaiho91-apk-download/" {LINK}>Jaiho91</a>, even though the two once used the same download domain. The Download URL button on the <a href="/all-yono-games/jaiho-spin/" {LINK}>Jaiho Spin page</a> now opens the Rummy Zip download site, so confirm the app's name and icon before installing. Login happens inside the app with your phone number, and the Promo Code page shows today's code status.
       </div>
 
       <h2>Key Takeaways</h2>
@@ -2115,10 +2115,10 @@ NEW_POSTS = [
         <thead><tr><th>What</th><th>Details</th></tr></thead>
         <tbody>
           <tr><td>Category</td><td>Arcade (quick-round format)</td></tr>
-          <tr><td>Current download domain</td><td>jaihospinss.com &mdash; also currently used by Jaiho91</td></tr>
+          <tr><td>Current download domain</td><td>rummyzip7.com (shared with Rummy Zip since 22 December 2026)</td></tr>
           <tr><td>Login method</td><td>Phone number + SMS OTP, inside the app only</td></tr>
           <tr><td>Promo code schedule</td><td>Morning, afternoon, evening &mdash; updated daily</td></tr>
-          <tr><td>Same app as Jaiho91?</td><td>No &mdash; separate apps, separate accounts, just a shared hosting domain right now</td></tr>
+          <tr><td>Same app as Jaiho91?</td><td>No &mdash; separate apps, separate accounts</td></tr>
         </tbody>
       </table>
 
@@ -2126,8 +2126,8 @@ NEW_POSTS = [
         All Yono India is an independent directory. It is not the developer, publisher, or operator of Jaiho Spin. This site does not handle login, registration, deposits, or withdrawals. Read the <a href="/disclaimer/" {LINK}>Disclaimer</a> before using any external link.
       </div>
 
-      <h2>Why Does Jaiho Spin Share a Domain With Jaiho91?</h2>
-      <p>Right now, both Jaiho Spin and Jaiho91's download links point to the same address, jaihospinss.com. That's a hosting/distribution detail, not a sign the two are the same app &mdash; they're listed separately on this directory because they're separate products, with their own accounts, promo codes, and update schedules.</p>
+      <h2>Is Jaiho Spin the Same App as Jaiho91?</h2>
+      <p>No. When this guide was written in July 2026, both apps' download links pointed to the same address, jaihospinss.com. That was a hosting detail, not a sign that the two are one app. They are listed separately here because they have their own accounts, promo codes and update schedules. Neither uses that address now: Jaiho91's button leads to jaiho91api.com, and Jaiho Spin's opens the Rummy Zip download site.</p>
       <p>Shared domains happen across this network more often than you'd expect. Developers sometimes distribute more than one app from the same landing page, especially within the same broader Jaiho family. Always confirm you're installing the app whose icon and name actually match "Jaiho Spin" before proceeding, regardless of which domain the link currently sits on.</p>
 
       <h2>How Do I Download the Jaiho Spin APK?</h2>
@@ -2162,7 +2162,7 @@ NEW_POSTS = [
       <h2>FAQs About Jaiho Spin</h2>
       <!--FAQS_LIST-->''',
         "faqs": [
-            {"question": "Is Jaiho Spin the same app as Jaiho91?", "answer": "No. They're separate apps with separate accounts and promo codes &mdash; they just currently share the same download domain, jaihospinss.com, which is a hosting detail, not a sign of shared ownership."},
+            {"question": "Is Jaiho Spin the same app as Jaiho91?", "answer": "No. They're separate apps with separate accounts and promo codes. They used to share a download domain, jaihospinss.com, which was a hosting detail, not a sign of shared ownership."},
             {"question": "Is Jaiho Spin a card game?", "answer": "No. It's filed under Arcade, meaning short, quick-play rounds rather than a live card table or a classic reel-based slots format."},
             {"question": "How do I check if a Jaiho Spin promo code is currently available?", "answer": "Check the Promo Code page for the current slot's status. A visible code is redeemable now; \"Checking\" means it's still being confirmed."},
             {"question": "What happens if my connection drops during a Jaiho Spin round?", "answer": "There's no live opponent involved, so there's no shared match to forfeit, but a weak connection can still interrupt a round from loading properly."},
@@ -2433,7 +2433,7 @@ NEW_POSTS = [
         "keywords": "rummy77 apk, rummy77 apk download, rummy 77 yono, rummy77 login, rummy77 promo code",
         "eyebrow": "Rummy Games",
         "cover_image": "/assets/images/blog/rummy77-apk-download.webp",
-        "image_alt": "Rummy77 APK download guide showing the official download link, login process, and promo code status for Indian users",
+        "image_alt": "Rummy77 APK download guide showing the download link, login process, and promo code status for Indian users",
         "breadcrumb_label": "Rummy77 APK Download Guide",
         "published_date": "2026-08-06",
         "body_html": f'''<div class="callout" style="border-color:rgba(34,197,94,0.35);background:rgba(34,197,94,0.08)">
@@ -2445,7 +2445,7 @@ NEW_POSTS = [
         <thead><tr><th>What</th><th>Details</th></tr></thead>
         <tbody>
           <tr><td>Category</td><td>Rummy</td></tr>
-          <tr><td>Current download domain</td><td>rummy77a.com</td></tr>
+          <tr><td>Current download domain</td><td>mahagames49.com (shared with Maha Games)</td></tr>
           <tr><td>Login method</td><td>Phone number + SMS OTP, inside the app only</td></tr>
           <tr><td>Promo code schedule</td><td>Morning, afternoon, evening &mdash; updated as codes release</td></tr>
           <tr><td>Often confused with</td><td>ABC Rummy, Boss Rummy, Rummy888, Rummy 91</td></tr>
@@ -2460,7 +2460,7 @@ NEW_POSTS = [
       <p>It's a brand suffix, not a version number, table count, or odds figure. Numbered rummy names are common in this directory &mdash; Rummy888 and Rummy 91 follow the same convention &mdash; and each number functions as identity rather than a claim about the game itself. Rummy77 is a separate app from those two, despite the shared naming style.</p>
 
       <h2>How Do I Download the Rummy77 APK?</h2>
-      <p>Use the Download URL button on the <a href="/all-yono-games/rummy77/" {LINK}>Rummy77 directory page</a> &mdash; the current build is hosted at rummy77a.com, though like every link in this network, that address isn't permanent. The developer reissues it periodically with a new tracking code, so a link saved from a chat a few weeks ago has real odds of being dead today.</p>
+      <p>Use the Download URL button on the <a href="/all-yono-games/rummy77/" {LINK}>Rummy77 directory page</a> &mdash; its button now opens the Maha Games download site (mahagames49.com), because Rummy77 shares its referral link with Maha Games. Like every link in this network, that address isn't permanent. The developer reissues it periodically with a new tracking code, so a link saved from a chat a few weeks ago has real odds of being dead today.</p>
 
       <h2>How Does Rummy77 Login Work?</h2>
       <p>Login happens entirely inside the app, not on this website. Open Rummy77 after installing it, enter your phone number, and confirm the OTP sent by SMS. This directory does not provide a login form and never asks for your password, OTP, or account details.</p>
@@ -2475,7 +2475,7 @@ NEW_POSTS = [
       <!--FAQS_LIST-->''',
         "faqs": [
             {"question": "What does the \"77\" in Rummy77 mean?", "answer": "It's a brand suffix, not a version number or odds figure. Numbered rummy names like this are common across the directory (Rummy888, Rummy 91) and each functions as identity, not information about the game."},
-            {"question": "How do I download the Rummy77 APK?", "answer": "Use the Download URL button on the Rummy77 directory page — the current build is hosted at rummy77a.com, and that address gets reissued periodically with a new tracking code."},
+            {"question": "How do I download the Rummy77 APK?", "answer": "Use the Rummy77 directory page rather than an old link. That button now goes to mahagames49.com, the Maha Games download site, so look at the app name there before installing."},
             {"question": "How does Rummy77 login work?", "answer": "Login happens entirely inside the app after installing it — enter your phone number and confirm the SMS OTP. This website does not provide a login form."},
             {"question": "Is there a Rummy77 promo code today?", "answer": "Check the Promo Code page for the current status. A visible code is redeemable immediately; \"Waiting to Release\" means none has been issued for that window yet."},
         ],
@@ -2941,7 +2941,7 @@ NEW_POSTS = [
       <h2>How the Online Gaming Act 2025 Affects Ever 777</h2>
       <p>The Promotion and Regulation of Online Gaming Act, 2025, in force with the Online Gaming Rules, 2026 since 1 May 2026, prohibits online money games nationally, regardless of whether they're based on skill, chance, or both &mdash; spin and multiplier formats like Ever 777's fall squarely under that prohibition for real-money play. As of this guide's publish date, we have not confirmed whether Ever 777 holds any licensing claim under this framework; the app's own in-app disclosures are the authoritative source here, not third-party claims. See our <a href="/blog/is-online-rummy-legal-in-india/" {LINK}>full legal status guide</a> for what the Act covers generally.</p>
 
-      <h2>State-by-State Availability</h2>
+      <h2>Why Old State Lists No Longer Decide It</h2>
       <p>Older state-by-state lists of where real-money gaming apps are restricted predate the 2025 Act. Since 1 May 2026, the Act has prohibited online money games across India, whatever any state did before. We have not independently tested whether Ever 777 geo-blocks users in any state; this directory does not confirm state-level enforcement behavior for any single app.</p>
 
       <h2>What We've Verified vs. What We Haven't</h2>
@@ -2990,7 +2990,7 @@ NEW_POSTS = [
       <h2>How the Online Gaming Act 2025 Affects Jeetexch</h2>
       <p>The Promotion and Regulation of Online Gaming Act, 2025, in force with the Online Gaming Rules, 2026 since 1 May 2026, prohibits online money games nationally, regardless of whether they're based on skill, chance, or both &mdash; real-money formats like Jeetexch's fall squarely under that prohibition for real-money play. As of this guide's publish date, we have not confirmed whether Jeetexch holds any licensing claim under this framework; the app's own in-app disclosures are the authoritative source here, not third-party claims. See our <a href="/blog/is-online-rummy-legal-in-india/" {LINK}>full legal status guide</a> for what the Act covers generally.</p>
 
-      <h2>State-by-State Availability</h2>
+      <h2>Old State Restriction Lists</h2>
       <p>Older state-by-state lists of where real-money gaming apps are restricted predate the 2025 Act, which has prohibited online money games across India since 1 May 2026. We have not independently tested whether Jeetexch geo-blocks users in any state; this directory does not confirm state-level enforcement behavior for any single app.</p>
 
       <h2>What We've Verified vs. What We Haven't</h2>
